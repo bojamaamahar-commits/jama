@@ -1,0 +1,46 @@
+
+{
+  "header": {
+    "title": "AI Marketing Maestro",
+    "subtitle": "Your complete AI-powered marketing campaign toolkit."
+  },
+  "tabs": {
+    "campaign": "Campaign Generator",
+    "image": "Image Generator",
+    "chat": "Chat Bot"
+  },
+  "campaignGenerator": {
+    "title": "Email Campaign Idea",
+    "placeholder": "e.g., A flash sale for our new line of eco-friendly winter jackets.",
+    "button": "Generate Campaign",
+    "buttonLoading": "Generating...",
+    "errorPrompt": "Please enter a prompt for your campaign.",
+    "subjectsTitle": "Subject Lines",
+    "bodyTitle": "Email Body",
+    "visualTitle": "Campaign Visual"
+  },
+  "imageGenerator": {
+    "title": "Image Prompt",
+    "placeholder": "e.g., A majestic eagle soaring over mountains.",
+    "button": "Generate Image",
+    "buttonLoading": "Generating",
+    "errorPrompt": "Please enter a prompt for the image.",
+    "aspectRatio": {
+      "landscape": "Landscape (16:9)",
+      "portrait": "Portrait (9:16)",
+      "square": "Square (1:1)",
+      "photo": "Photo (4:3)",
+      "tall": "Tall (3:4)"
+    },
+    "imageTitle": "Generated Image"
+  },
+  "chatBot": {
+    "title": "Marketing Assistant",
+    "initialMessage": "Hello! I'm your AI marketing assistant. How can I help you today?",
+    "placeholder": "Ask a marketing question...",
+    "errorMessage": "Sorry, I encountered an error. Please try again."
+  },
+  "languageSwitcher": {
+    "label": "Language"
+  }
+}
